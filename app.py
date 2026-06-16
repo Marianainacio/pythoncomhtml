@@ -4,8 +4,11 @@ app = Flask(__name__)
 
 @app.route('/')
 def inicio():
-    nome = "Turma de programação"
+    nome = "Turma de Programação"
     curso = "Python com HTML"
 
-    return render_template
-'index.html'
+    return render_template(
+        'index.html'
+        nome = nome,
+        curso = curso
+    )
